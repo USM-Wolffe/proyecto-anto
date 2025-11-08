@@ -1,0 +1,236 @@
+.parking-list-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--bg-white);
+  border-radius: 24px 24px 0 0;
+  box-shadow: var(--shadow-xl);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  max-height: 70vh;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.parking-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 2px solid var(--border-color);
+  background: var(--bg-white);
+  border-radius: 24px 24px 0 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.parking-list-header h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.close-list-btn {
+  background: var(--bg-gray);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.close-list-btn:hover {
+  background: var(--border-color);
+  color: var(--text-primary);
+}
+
+.parking-list-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0;
+}
+
+.empty-state {
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.parking-list-item {
+  display: flex;
+  padding: 20px;
+  border-bottom: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--bg-white);
+}
+
+.parking-list-item:hover {
+  background: var(--bg-light);
+}
+
+.parking-list-item.selected {
+  background: #FFF5F0;
+  border-left: 4px solid var(--primary-color);
+}
+
+.parking-list-item-main {
+  flex: 1;
+}
+
+.parking-list-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+.parking-list-item-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+.availability-badge {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.availability-badge.high {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.availability-badge.medium {
+  background: #FEF3C7;
+  color: #92400E;
+}
+
+.availability-badge.low {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+.parking-address {
+  margin: 8px 0 12px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.parking-list-item-footer {
+  margin-top: 12px;
+}
+
+.parking-info-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.info-icon {
+  font-size: 14px;
+}
+
+.parking-availability-bar {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-gray);
+  border-radius: 3px;
+  overflow: hidden;
+  display: flex;
+  margin-top: 8px;
+}
+
+.availability-bar-fill {
+  height: 100%;
+  transition: width 0.3s;
+}
+
+.availability-bar-fill.free {
+  background: var(--success-color);
+}
+
+.availability-bar-fill.reserved {
+  background: var(--warning-color);
+}
+
+.availability-bar-fill.occupied {
+  background: var(--danger-color);
+}
+
+.parking-list-item-action {
+  display: flex;
+  align-items: center;
+  padding-left: 16px;
+}
+
+.view-details-btn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.view-details-btn:hover {
+  background: var(--primary-dark);
+  transform: translateX(2px);
+}
+
+@media (max-width: 768px) {
+  .parking-list-container {
+    max-height: 80vh;
+  }
+  
+  .parking-list-item {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .parking-list-item-action {
+    padding-left: 0;
+  }
+  
+  .view-details-btn {
+    width: 100%;
+  }
+}

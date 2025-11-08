@@ -1,0 +1,108 @@
+.map-view {
+  width: 100%;
+  height: 100%;
+}
+
+.custom-parking-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.user-location-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.parking-popup {
+  min-width: 220px;
+  padding: 4px;
+}
+
+.parking-popup h3 {
+  margin: 0 0 8px 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.parking-popup .address {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.availability-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 12px 0;
+  font-size: 13px;
+}
+
+.availability-summary .free {
+  color: var(--success-color);
+  font-weight: 600;
+}
+
+.availability-summary .reserved {
+  color: var(--warning-color);
+  font-weight: 600;
+}
+
+.availability-summary .occupied {
+  color: var(--danger-color);
+  font-weight: 600;
+}
+
+.parking-popup .rate {
+  margin: 10px 0 6px 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.parking-popup .distance {
+  margin: 6px 0 10px 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.details-btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: all 0.2s;
+}
+
+.details-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(255, 107, 53, 0.3);
+}
+
+/* Leaflet popup customization */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+.leaflet-popup-tip {
+  background: white;
+}
+
+.leaflet-popup-close-button {
+  font-size: 20px;
+  color: var(--text-secondary);
+  padding: 4px;
+}
+
+.leaflet-popup-close-button:hover {
+  color: var(--text-primary);
+}

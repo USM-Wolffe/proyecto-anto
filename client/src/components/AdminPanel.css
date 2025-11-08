@@ -1,0 +1,253 @@
+.admin-panel {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 400px;
+  max-width: 90vw;
+  height: 100%;
+  background: white;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.admin-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 2px solid #eee;
+  background: #007bff;
+  color: white;
+}
+
+.admin-panel-header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.admin-panel-content {
+  padding: 20px;
+  flex: 1;
+}
+
+.login-form {
+  max-width: 300px;
+  margin: 40px auto;
+}
+
+.login-form h3 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #666;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.2s;
+}
+
+.login-btn:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.login-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-hint {
+  margin-top: 15px;
+  text-align: center;
+  color: #666;
+}
+
+.error-message {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.admin-lots-list h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.admin-lot-item {
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.admin-lot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.admin-lot-header:hover {
+  background: #e9ecef;
+}
+
+.admin-lot-header strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.lot-availability {
+  font-size: 12px;
+  color: #666;
+}
+
+.expand-icon {
+  font-size: 12px;
+  color: #666;
+}
+
+.admin-spaces-list {
+  padding: 10px;
+  background: white;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.admin-space-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-space-item:last-child {
+  border-bottom: none;
+}
+
+.space-info {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.space-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.status-btn {
+  padding: 4px 8px;
+  border: 1px solid;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+}
+
+.status-btn.free {
+  background: white;
+  border-color: #28a745;
+  color: #28a745;
+}
+
+.status-btn.free:hover {
+  background: #28a745;
+  color: white;
+}
+
+.status-btn.free.active {
+  background: #28a745;
+  color: white;
+}
+
+.status-btn.reserved {
+  background: white;
+  border-color: #ffc107;
+  color: #ffc107;
+}
+
+.status-btn.reserved:hover {
+  background: #ffc107;
+  color: white;
+}
+
+.status-btn.reserved.active {
+  background: #ffc107;
+  color: white;
+}
+
+.status-btn.occupied {
+  background: white;
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.status-btn.occupied:hover {
+  background: #dc3545;
+  color: white;
+}
+
+.status-btn.occupied.active {
+  background: #dc3545;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .admin-panel {
+    width: 100%;
+    max-width: 100%;
+  }
+}
